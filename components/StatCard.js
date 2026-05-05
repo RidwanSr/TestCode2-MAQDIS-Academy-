@@ -8,7 +8,9 @@ export default function StatCard({ title, value, caption, gradient, icon, delay 
     >
       <div className="relative z-10">
         <p className="text-xs font-semibold text-white/85">{title}</p>
-        <p className="mt-2 text-2xl font-black leading-none tracking-tight sm:text-3xl">{value}</p>
+        <p className="mt-2 max-w-[11rem] break-words text-xl font-black leading-tight tracking-tight min-[420px]:text-2xl sm:max-w-none sm:text-3xl">
+          {value}
+        </p>
         <p className="mt-2 text-xs font-medium text-white/80">{caption}</p>
       </div>
       <Icon name={icon} className="absolute right-4 top-1/2 h-16 w-16 -translate-y-1/2 text-white/35" />

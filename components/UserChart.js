@@ -41,8 +41,14 @@ export default function UserChart() {
         </select>
       </div>
 
-      <div className="overflow-x-auto">
-        <svg className="min-w-[760px]" viewBox={`0 0 ${width} ${height}`} role="img" aria-label="Grafik statistik user">
+      <div className="w-full overflow-hidden">
+        <svg
+          className="h-auto w-full"
+          viewBox={`0 0 ${width} ${height}`}
+          preserveAspectRatio="none"
+          role="img"
+          aria-label="Grafik statistik user"
+        >
           <defs>
             <linearGradient id="totalGradient" x1="0" x2="0" y1="0" y2="1">
               <stop offset="0%" stopColor="#67e8f9" stopOpacity="0.52" />
@@ -75,7 +81,7 @@ export default function UserChart() {
             return (
               <g key={item.month}>
                 <line x1={x} x2={x} y1={padding} y2={height - padding} stroke="#eef2f7" />
-                <text x={x} y={height - 14} textAnchor="middle" className="fill-slate-500 text-[11px]">
+                <text x={x} y={height - 14} textAnchor="middle" className="fill-slate-500 text-[10px] sm:text-[11px]">
                   {item.month.slice(0, 3)}
                 </text>
               </g>
